@@ -4,7 +4,7 @@
  */
 const SITE_CONFIG = {
   // 오픈채팅 주소 (예: "https://open.kakao.com/...")를 입력하면 과외 문의 창 안에 바로 링크가 표시됩니다.
-  openChatUrl: "",
+  openChatUrl: "https://open.kakao.com/o/s78aSCZi",
   pdfUrl: "",
 };
 
@@ -25,7 +25,7 @@ function initTutoringView() {
       link.href = cleanUrl;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
-      link.textContent = "오픈채팅 바로가기 ›";
+      link.textContent = "오픈채팅방 주소 ›";
       openChatSlot.appendChild(link);
     } else {
       const pending = document.createElement("span");
